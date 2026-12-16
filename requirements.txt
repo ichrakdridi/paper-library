@@ -1,0 +1,18 @@
+# Collecte
+arxiv
+python-dotenv
+# RAG (comme dans le cours)
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+langchain-qdrant
+qdrant-client
+langchain-groq
+# Serveur MCP
+mcp[cli]<2
+# Interface web
+streamlit
+pandas
+# Tests
+pytest
