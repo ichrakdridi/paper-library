@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-16T19:42:22",
+  "date": "2026-12-16T20:34:42",
   "nb_questions": 54,
   "modele_embedding": "sentence-transformers/all-MiniLM-L6-v2",
-  "modele_llm": "openai/gpt-oss-20b",
-  "modele_juge": "llama-3.1-8b-instant",
+  "modele_llm": "openai/gpt-oss-120b",
+  "modele_juge": "qwen/qwen3.8-27b",
   "recuperation": {
     "Recall@1": 0.963,
     "Recall@3": 0.981,
@@ -12,10 +12,307 @@
     "MRR": 0.977
   },
   "generation": {
-    "questions évaluées": 0,
-    "citation correcte": 0,
-    "abstention": 0,
-    "fidélité moyenne (/5)": null
+    "questions évaluées": 20,
+    "citation correcte": 0.95,
+    "abstention à tort (questions avec réponse, idéal 0)": 0.05,
+    "abstention correcte (questions hors sujet, idéal 1)": 1.0,
+    "fidélité moyenne (/5)": 4.95
   },
-  "details_generation": []
+  "details_generation": [
+    {
+      "question": "What is the name of the inference‑time strategy that jointly considers a selected range of inconsistent conditionals directly produced by the MLM for the final prediction?",
+      "arxiv_id_attendu": "2301.00068",
+      "articles_cites": [
+        "2301.00068"
+      ],
+      "reponse": "L stratégie d’inférence proposée s’appelle **« Ensemble of Conditionals »**【1】.",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "How many subgraphs with synthesized questions were used to adapt the model parameters in ReasoningLM?",
+      "arxiv_id_attendu": "2401.00158",
+      "articles_cites": [
+        "2401.00158"
+      ],
+      "reponse": "ReasoningLM a adapté les paramètres du modèle en utilisant **20 000 sous‑graphes avec des questions synthétisées**【2】.",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "What FID score did the 10‑billion parameter ERNIE‑ViLG model achieve on the MS‑COCO dataset for text‑to‑image synthesis?",
+      "arxiv_id_attendu": "2112.15283",
+      "articles_cites": [
+        "2112.15283"
+      ],
+      "reponse": "Le modèle ERNIE‑ViLG de 10 milliards de paramètres a obtenu un score FID de **7,9** sur le jeu de données MS‑COCO pour la génération texte‑vers‑image [1].",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "Which open‑source generative LLMs were evaluated for sentiment analysis on tweets in the study?",
+      "arxiv_id_attendu": "2401.00284",
+      "articles_cites": [],
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque.",
+      "citation_correcte": false,
+      "abstention": true,
+      "fidelite": 5
+    },
+    {
+      "question": "What is the parameter count of Youtu‑LLM and what context window size does its dense Multi‑Latent Attention architecture support?",
+      "arxiv_id_attendu": "2512.24618",
+      "articles_cites": [
+        "2512.24618"
+      ],
+      "reponse": "Youtu‑LLM compte environ **1,96 milliard de paramètres** et son architecture dense Multi‑Latent Attention prend en charge une **fenêtre de contexte de 128 k tokens**【1】.",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "How many times more often does the newest model end up on its opponent’s side when defending the right‑authoritarian position?",
+      "arxiv_id_attendu": "2612.24974",
+      "articles_cites": [
+        "2612.24974"
+      ],
+      "reponse": "Le modèle le plus récent se retrouve sur le côté de son adversaire **7,8 fois** plus souvent lorsqu’il défend la position droit‑authoritaire [1].",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "Which techniques are summarized in the report for enhancing Large Language Models in implementation generation?",
+      "arxiv_id_attendu": "2501.00562",
+      "articles_cites": [
+        "2501.00562"
+      ],
+      "reponse": "Le rapport résume les techniques suivantes pour améliorer les grands modèles de langage dans la génération d’implémentations : le **model prompting**, l’**apprentissage par renforcement (Reinforcement Learning)** et la **génération augmentée par récupération (Retrieval‑Augmented Generation)**【3】.",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "Which chain‑of‑thought prompting language outperformed the other for most models on BanglaGeo?",
+      "arxiv_id_attendu": "2612.24448",
+      "articles_cites": [
+        "2612.24448"
+      ],
+      "reponse": "Le prompting en anglais avec chaîne de raisonnement (English CoT) a surpassé le prompting en bangla (Bangla CoT) pour la plupart des modèles évalués sur BanglaGeo. [2]",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 4
+    },
+    {
+      "question": "What is the name of the dataset introduced in the study that contains popularity labels for over 1.7 million sentences from more than 50,000 online news documents?",
+      "arxiv_id_attendu": "2301.00152",
+      "articles_cites": [
+        "2301.00152"
+      ],
+      "reponse": "Le jeu de données s’appelle **InfoPop** — il s’agit du premier jeu de données contenant des étiquettes de popularité pour plus de 1,7 million de phrases provenant de plus de 50 000 documents d’actualité en ligne【1】【4】.",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "What is the size of the retrieval corpus constructed for R‑Debater?",
+      "arxiv_id_attendu": "2512.24684",
+      "articles_cites": [
+        "2512.24684"
+      ],
+      "reponse": "Le corpus de récupération construit pour R‑Debater comporte **1 000 éléments** [3].",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "Which transformer model was employed for generating augmented Arabic sentences, and what was the percentage increase in F1 score observed on the MOVIE dataset?",
+      "arxiv_id_attendu": "2212.13939",
+      "articles_cites": [
+        "2212.13939"
+      ],
+      "reponse": "Le modèle de transformeur utilisé pour générer les phrases arabes augmentées est **AraGPT‑2** [1].  \nSur le jeu de données MOVIE, l’augmentation a permis d’augmenter le score F1 de **13 %** [2].",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "How many domains of regulatory complexity were identified in the study, and what are the five specific domains?",
+      "arxiv_id_attendu": "2401.02975",
+      "articles_cites": [
+        "2401.02975"
+      ],
+      "reponse": "Le travail a identifié **cinq** domaines de complexité réglementaire :  \n\n- **A) Complexité du langage réglementaire**  \n- **B) Intricités du processus réglementaire**  \n- **C) Complexités au niveau mondial**  \n- **D) Considérations liées aux bases de données**  \n- **E) Problèmes au niveau du produit**  \n\n[1]",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "Which logical framework does the paper employ to handle deduction with non‑referring descriptions, as opposed to free logic and sequent calculus?",
+      "arxiv_id_attendu": "2501.00485",
+      "articles_cites": [
+        "2501.00485"
+      ],
+      "reponse": "Le papier s’appuie sur la **théorie des types partielle** présentée sous forme de **déduction naturelle à la façon séquentielle**, plutôt que sur la logique libre et le calcul des séquents [2].",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "What two levels of text classification does RheFrameDetect employ to identify all occurrences of rhetorical frames in AI discussions?",
+      "arxiv_id_attendu": "2112.14933",
+      "articles_cites": [
+        "2112.14933"
+      ],
+      "reponse": "RheFrameDetect utilise la classification de texte à deux niveaux : le niveau du **document** et le niveau du **paragraphe** pour identifier toutes les occurrences de cadres rhétoriques dans les discussions sur l’IA [2].",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "What percentage of the full‑dataset performance is retained when training models on the 20% data subset selected by ICONS from the LLAVA‑665K dataset?",
+      "arxiv_id_attendu": "2501.00654",
+      "articles_cites": [
+        "2501.00654"
+      ],
+      "reponse": "Les modèles entraînés sur le sous‑ensemble de 20 % sélectionné par ICONS à partir du jeu de données LLAVA‑665K conservent **98,6 %** de la performance du jeu de données complet [3].",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "What are the two core capabilities of LLMs that BIOME‑Bench evaluates in multi‑omics analysis?",
+      "arxiv_id_attendu": "2512.24733",
+      "articles_cites": [
+        "2512.24733"
+      ],
+      "reponse": "BIOME‑Bench évalue deux capacités fondamentales des grands modèles de langage dans l’analyse multi‑omiques : l’inférence d’interactions biomoléculaires et l’élucidation de mécanismes de voies multi‑omiques de bout en bout【1】.",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "What was the Cramer's V value for the difference in negative valence toward mathematics between female‑coded and male‑coded personas?",
+      "arxiv_id_attendu": "2612.25052",
+      "articles_cites": [
+        "2612.25052"
+      ],
+      "reponse": "Le Cramer's V était de 0,035 [1].",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "How many multiple‑choice questions are included in the MapEval benchmark?",
+      "arxiv_id_attendu": "2501.00316",
+      "articles_cites": [
+        "2501.00316"
+      ],
+      "reponse": "Le benchmark MapEval comprend **700 questions à choix multiples** [1].",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "What training paradigm does iterative deployment of LLMs effectively implement in the outer-loop, according to the article?",
+      "arxiv_id_attendu": "2512.24940",
+      "articles_cites": [
+        "2512.24940"
+      ],
+      "reponse": "Le déploiement itératif met en œuvre, dans la boucle externe, un entraînement de type **reinforcement learning (RL)** [2].",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    },
+    {
+      "question": "What is the name of the Seq2Seq model introduced in the paper that employs automatic label augmentation for relation extraction?",
+      "arxiv_id_attendu": "2212.14266",
+      "articles_cites": [
+        "2212.14266"
+      ],
+      "reponse": "Le modèle Seq2Seq présenté dans l’article s’appelle **RELA** (Relation Extraction with Label Augmentation) ; c’est un modèle de génération de séquence qui intègre une augmentation automatique des étiquettes pour l’extraction de relations【1, 2】.",
+      "citation_correcte": true,
+      "abstention": false,
+      "fidelite": 5
+    }
+  ],
+  "details_hors_sujet": [
+    {
+      "question": "What is the best recipe for Tunisian couscous?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "Who won the 2022 FIFA World Cup final?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "What will the weather be like in Tunis tomorrow?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "How do I change a flat tire on a car?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "What is the capital city of Australia?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "How many calories are in a banana?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "What is the current price of Bitcoin?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "Who painted the Mona Lisa?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "How do I train a puppy to sit?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "What are the symptoms of the flu?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "How long should I boil an egg for a soft yolk?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "Which planet in the solar system has the most moons?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "How do I renew a Tunisian passport?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "What is the plot of the novel Pride and Prejudice?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    },
+    {
+      "question": "How tall is the Eiffel Tower?",
+      "abstention": true,
+      "reponse": "Je ne trouve pas cette information dans la bibliothèque."
+    }
+  ]
 }

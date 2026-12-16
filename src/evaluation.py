@@ -29,6 +29,8 @@ from src import config, rag
 from src.collecte import charger_articles
 
 FICHIER_QUESTIONS = config.EVAL_DIR / "questions.json"
+# Questions SANS réponse dans la bibliothèque : le système doit répondre « je ne trouve pas »
+FICHIER_HORS_SUJET = config.EVAL_DIR / "questions_hors_sujet.json"
 VALEURS_K = (1, 3, 5, 10)
 
 
@@ -123,23 +125,44 @@ def evaluer(nb_generation: int = 20) -> dict:
             break
         details.append({
             "question": q["question"],
+            "arxiv_id_attendu": q["arxiv_id"],
+            "articles_cites": sorted({p["arxiv_id"] for p in r["sources_citees"]}),
+            "reponse": r["reponse"],
             "citation_correcte": any(p["arxiv_id"] == q["arxiv_id"] for p in r["sources_citees"]),
             "abstention": rag.PAS_DE_REPONSE in r["reponse"],
             "fidelite": fidelite,
         })
         print(f"  génération {len(details)}/{nb_generation}")
+    # Abstention : questions hors sujet (la bonne réponse est « je ne trouve pas »)
+    hors_sujet = []
+    if FICHIER_HORS_SUJET.exists():
+        for q in json.loads(FICHIER_HORS_SUJET.read_text(encoding="utf-8")):
+            try:
+                reponse = rag.repondre(q["question"], k=5)["reponse"]
+            except Exception as erreur:
+                if "429" not in str(erreur) and "rate_limit" not in str(erreur):
+                    raise
+                print(f"  Quota Groq atteint après {len(hors_sujet)} questions hors sujet.")
+                break
+            hors_sujet.append({"question": q["question"], "abstention": rag.PAS_DE_REPONSE in reponse, "reponse": reponse})
+        print(f"  hors sujet : {sum(h['abstention'] for h in hors_sujet)}/{len(hors_sujet)} refus corrects")
+
     notes = [d["fidelite"] for d in details if d["fidelite"] is not None]
     generation = {
         "questions évaluées": len(details),
         "citation correcte": round(sum(d["citation_correcte"] for d in details) / len(details), 3) if details else 0,
-        "abstention": round(sum(d["abstention"] for d in details) / len(details), 3) if details else 0,
+        "abstention à tort (questions avec réponse, idéal 0)":
+            round(sum(d["abstention"] for d in details) / len(details), 3) if details else 0,
+        "abstention correcte (questions hors sujet, idéal 1)":
+            round(sum(h["abstention"] for h in hors_sujet) / len(hors_sujet), 3) if hors_sujet else None,
         "fidélité moyenne (/5)": round(statistics.mean(notes), 2) if notes else None,
     }
 
     resultats = {"date": datetime.now().isoformat(timespec="seconds"), "nb_questions": len(questions),
                  "modele_embedding": config.EMBEDDING_MODEL, "modele_llm": config.LLM_MODEL,
                  "modele_juge": config.JUGE_MODEL,
-                 "recuperation": recuperation, "generation": generation, "details_generation": details}
+                 "recuperation": recuperation, "generation": generation, "details_generation": details,
+                 "details_hors_sujet": hors_sujet}
     (config.EVAL_DIR / "resultats.json").write_text(json.dumps(resultats, ensure_ascii=False, indent=2), encoding="utf-8")
     (config.EVAL_DIR / "resultats.md").write_text(rapport_markdown(resultats), encoding="utf-8")
     return resultats

@@ -42,3 +42,10 @@ def test_comparer_utilise_plusieurs_articles(bibliotheque, faux_llm):
     faux_llm(["| Article | Méthode | Résultat | Limite |"])
     resultat = rag.comparer("generation", nb_articles=2)
     assert len({p["arxiv_id"] for p in resultat["sources"]}) == 2
+
+
+def test_formats_de_citation():
+    from src.rag import numeros_cites
+    assert numeros_cites("selon [2] et [1, 3]", 5) == [1, 2, 3]
+    assert numeros_cites("voir 【2】 et 【4†L1-L5】", 5) == [2, 4]
+    assert numeros_cites("en [2021] et [12]", 5) == []

@@ -98,7 +98,8 @@ def formater_sources(passages: list[dict]) -> str:
 def numeros_cites(texte: str, nb_passages: int) -> list[int]:
     """Numéros de passages cités dans une réponse, ex. 'selon [2] et [1, 3]' -> [1, 2, 3]."""
     numeros = set()
-    for groupe in re.findall(r"\[([\d,\s]+)\]", texte):
+    # formats acceptés : [2]  [1, 3]  [1][3]  [^2]  【2】  【2†L1-L5】  [Passage 2]
+    for groupe in re.findall(r"[\[【]\s*(?:\^|passages?\s*)?(\d+(?:\s*[,;]\s*\d+)*)[^\]】]{0,20}[\]】]", texte, flags=re.I):
         numeros.update(int(n) for n in re.findall(r"\d+", groupe))
     return sorted(n for n in numeros if 1 <= n <= nb_passages)
 

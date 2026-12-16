@@ -1,6 +1,6 @@
-# Résultats de l'évaluation (2026-12-16T19:42:22)
+# Résultats de l'évaluation (2026-12-16T20:34:42)
 
-54 questions · embeddings : sentence-transformers/all-MiniLM-L6-v2 · LLM : openai/gpt-oss-20b · juge : llama-3.1-8b-instant
+54 questions · embeddings : sentence-transformers/all-MiniLM-L6-v2 · LLM : openai/gpt-oss-120b · juge : qwen/qwen3.8-27b
 
 ## Récupération
 
@@ -16,7 +16,8 @@
 
 | Métrique | Valeur |
 |---|---|
-| questions évaluées | 0 |
-| citation correcte | 0 |
-| abstention | 0 |
-| fidélité moyenne (/5) | None |
+| questions évaluées | 20 |
+| citation correcte | 0.95 |
+| abstention à tort (questions avec réponse, idéal 0) | 0.05 |
+| abstention correcte (questions hors sujet, idéal 1) | 1.0 |
+| fidélité moyenne (/5) | 4.95 |
