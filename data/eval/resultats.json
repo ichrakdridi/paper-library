@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-16T19:42:22",
+  "nb_questions": 54,
+  "modele_embedding": "sentence-transformers/all-MiniLM-L6-v2",
+  "modele_llm": "openai/gpt-oss-20b",
+  "modele_juge": "llama-3.1-8b-instant",
+  "recuperation": {
+    "Recall@1": 0.963,
+    "Recall@3": 0.981,
+    "Recall@5": 1.0,
+    "Recall@10": 1.0,
+    "MRR": 0.977
+  },
+  "generation": {
+    "questions évaluées": 0,
+    "citation correcte": 0,
+    "abstention": 0,
+    "fidélité moyenne (/5)": null
+  },
+  "details_generation": []
+}

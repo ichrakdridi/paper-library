@@ -18,24 +18,46 @@ from src.collecte import ajouter_a_la_bibliotheque, charger_articles, recuperer_
 PAS_DE_REPONSE = "Je ne trouve pas cette information dans la bibliothèque."
 
 _llm = None
+_juge = None
 
 
 def configurer_llm(llm) -> None:
-    """Permet aux tests d'utiliser un faux LLM."""
-    global _llm
-    _llm = llm
+    """Permet aux tests d'utiliser un faux LLM (pour la génération ET pour le juge)."""
+    global _llm, _juge
+    _llm = _juge = llm
 
 
 def llm():
     global _llm
     if _llm is None:
         from langchain_groq import ChatGroq
-        _llm = ChatGroq(api_key=config.GROQ_API_KEY, model=config.LLM_MODEL, temperature=0)
+        _llm = ChatGroq(api_key=config.GROQ_API_KEY, model=config.LLM_MODEL, temperature=0, max_retries=6)
     return _llm
 
 
-def _generer(prompt: str) -> str:
-    return llm().invoke(prompt).content.strip()
+def llm_juge():
+    """Le modèle qui NOTE les réponses pendant l'évaluation (différent de celui qui répond)."""
+    global _juge
+    if _juge is None:
+        from langchain_groq import ChatGroq
+        _juge = ChatGroq(api_key=config.GROQ_API_KEY, model=config.JUGE_MODEL, temperature=0, max_retries=6)
+    return _juge
+
+
+def _generer(prompt: str, juge: bool = False) -> str:
+    global _juge
+    if not juge:
+        return llm().invoke(prompt).content.strip()
+    try:
+        return llm_juge().invoke(prompt).content.strip()
+    except Exception as erreur:
+        if "model_not_found" not in str(erreur):
+            raise
+        # le modèle juge n'existe pas (ou plus) chez Groq : on prend le modèle principal
+        print(f"[juge] {config.JUGE_MODEL} indisponible chez Groq -> juge = {config.LLM_MODEL}")
+        config.JUGE_MODEL = config.LLM_MODEL  # pour que le rapport indique le vrai juge
+        _juge = llm()
+        return _juge.invoke(prompt).content.strip()
 
 
 # ----------------------------------------------------------------- récupération

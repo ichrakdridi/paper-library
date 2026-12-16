@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "question": "What is the name of the inference‑time strategy that jointly considers a selected range of inconsistent conditionals directly produced by the MLM for the final prediction?",
+    "arxiv_id": "2301.00068",
+    "titre": "Inconsistencies in Masked Language Models"
+  },
+  {
+    "id": 2,
+    "question": "How many subgraphs with synthesized questions were used to adapt the model parameters in ReasoningLM?",
+    "arxiv_id": "2401.00158",
+    "titre": "ReasoningLM: Enabling Structural Subgraph Reasoning in Pre-trained Language Models for Question Answering over Knowledge Graph"
+  },
+  {
+    "id": 3,
+    "question": "What FID score did the 10‑billion parameter ERNIE‑ViLG model achieve on the MS‑COCO dataset for text‑to‑image synthesis?",
+    "arxiv_id": "2112.15283",
+    "titre": "ERNIE-ViLG: Unified Generative Pre-training for Bidirectional Vision-Language Generation"
+  },
+  {
+    "id": 4,
+    "question": "Approximately how many instruction‑focused samples comprised the dataset used to train the instruction‑based model in this study?",
+    "arxiv_id": "2401.00579",
+    "titre": "Exploring the Effectiveness of Instruction Tuning in Biomedical Language Processing"
+  },
+  {
+    "id": 5,
+    "question": "Which open‑source generative LLMs were evaluated for sentiment analysis on tweets in the study?",
+    "arxiv_id": "2401.00284",
+    "titre": "Evaluation is all you need. Prompting Generative Large Language Models for Annotation Tasks in the Social Sciences. A Primer using Open Models"
+  },
+  {
+    "id": 6,
+    "question": "What is the parameter count of Youtu‑LLM and what context window size does its dense Multi‑Latent Attention architecture support?",
+    "arxiv_id": "2512.24618",
+    "titre": "Youtu-LLM: Unlocking the Native Agentic Potential for Lightweight Large Language Models"
+  },
+  {
+    "id": 7,
+    "question": "How many times more often does the newest model end up on its opponent’s side when defending the right‑authoritarian position?",
+    "arxiv_id": "2612.24974",
+    "titre": "ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models"
+  },
+  {
+    "id": 8,
+    "question": "Which techniques are summarized in the report for enhancing Large Language Models in implementation generation?",
+    "arxiv_id": "2501.00562",
+    "titre": "An Overview and Discussion on Using Large Language Models for Implementation Generation of Solutions to Open-Ended Problems"
+  },
+  {
+    "id": 9,
+    "question": "Which chain‑of‑thought prompting language outperformed the other for most models on BanglaGeo?",
+    "arxiv_id": "2612.24448",
+    "titre": "Beyond the Diagram: Probing VLMs on Bangla Geometry"
+  },
+  {
+    "id": 10,
+    "question": "What is the name of the dataset introduced in the study that contains popularity labels for over 1.7 million sentences from more than 50,000 online news documents?",
+    "arxiv_id": "2301.00152",
+    "titre": "Towards Proactively Forecasting Sentence-Specific Information Popularity within Online News Documents"
+  },
+  {
+    "id": 11,
+    "question": "What minimum training set size was required to achieve stable results in the study?",
+    "arxiv_id": "2501.00617",
+    "titre": "Toward Corpus Size Requirements for Training and Evaluating Depression Risk Models Using Spoken Language"
+  },
+  {
+    "id": 12,
+    "question": "What is the size of the retrieval corpus constructed for R‑Debater?",
+    "arxiv_id": "2512.24684",
+    "titre": "R-Debater: Retrieval-Augmented Debate Generation through Argumentative Memory"
+  },
+  {
+    "id": 13,
+    "question": "What percentage of adversarial texts does the proposed approach successfully repair?",
+    "arxiv_id": "2201.02504",
+    "titre": "Repairing Adversarial Texts through Perturbation"
+  },
+  {
+    "id": 14,
+    "question": "Which transformer model was employed for generating augmented Arabic sentences, and what was the percentage increase in F1 score observed on the MOVIE dataset?",
+    "arxiv_id": "2212.13939",
+    "titre": "Data Augmentation using Transformers and Similarity Measures for Improving Arabic Text Classification"
+  },
+  {
+    "id": 15,
+    "question": "How many domains of regulatory complexity were identified in the study, and what are the five specific domains?",
+    "arxiv_id": "2401.02975",
+    "titre": "Uncovering Regulatory Affairs Complexity in Medical Products: A Qualitative Assessment Utilizing Open Coding and Natural Language Processing (NLP)"
+  },
+  {
+    "id": 16,
+    "question": "Which logical framework does the paper employ to handle deduction with non‑referring descriptions, as opposed to free logic and sequent calculus?",
+    "arxiv_id": "2501.00485",
+    "titre": "Two Cases of Deduction with Non-referring Descriptions"
+  },
+  {
+    "id": 17,
+    "question": "What two levels of text classification does RheFrameDetect employ to identify all occurrences of rhetorical frames in AI discussions?",
+    "arxiv_id": "2112.14933",
+    "titre": "RheFrameDetect: A Text Classification System for Automatic Detection of Rhetorical Frames in AI from Open Sources"
+  },
+  {
+    "id": 18,
+    "question": "What percentage of the full‑dataset performance is retained when training models on the 20% data subset selected by ICONS from the LLAVA‑665K dataset?",
+    "arxiv_id": "2501.00654",
+    "titre": "ICONS: Influence Consensus for Vision-Language Data Selection"
+  },
+  {
+    "id": 19,
+    "question": "What are the two core capabilities of LLMs that BIOME‑Bench evaluates in multi‑omics analysis?",
+    "arxiv_id": "2512.24733",
+    "titre": "BIOME-Bench: A Benchmark for Biomolecular Interaction Inference and Multi-Omics Pathway Mechanism Elucidation from Scientific Literature"
+  },
+  {
+    "id": 20,
+    "question": "What was the Cramer's V value for the difference in negative valence toward mathematics between female‑coded and male‑coded personas?",
+    "arxiv_id": "2612.25052",
+    "titre": "Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs"
+  },
+  {
+    "id": 21,
+    "question": "How many multiple‑choice questions are included in the MapEval benchmark?",
+    "arxiv_id": "2501.00316",
+    "titre": "MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models"
+  },
+  {
+    "id": 22,
+    "question": "What training paradigm does iterative deployment of LLMs effectively implement in the outer-loop, according to the article?",
+    "arxiv_id": "2512.24940",
+    "titre": "Iterative Deployment Improves Planning Skills in LLMs"
+  },
+  {
+    "id": 23,
+    "question": "What is the name of the Seq2Seq model introduced in the paper that employs automatic label augmentation for relation extraction?",
+    "arxiv_id": "2212.14266",
+    "titre": "Sequence Generation with Label Augmentation for Relation Extraction"
+  },
+  {
+    "id": 24,
+    "question": "What specialized data mix, introduced via late‑stage curriculum training, is called Dolmino Mix 1124?",
+    "arxiv_id": "2501.00656",
+    "titre": "2 OLMo 2 Furious"
+  },
+  {
+    "id": 25,
+    "question": "What combination of components in CD‑LM enables the generation of multi‑token text chunks in a single decoding step?",
+    "arxiv_id": "2501.00343",
+    "titre": "Chunk-Distilled Language Modeling"
+  },
+  {
+    "id": 26,
+    "question": "Which statistical distribution was identified by BIC‑based model selection as the best fit for Termination Level distributions across all corpora?",
+    "arxiv_id": "2612.24619",
+    "titre": "A Structural Depth Ordering of Human and AI Lexicons via Ontological Differentiation: A New Semantics-Based Analytical Framework"
+  },
+  {
+    "id": 27,
+    "question": "What neural network architecture did the researchers implement to add an additional encoding layer to the embedding models?",
+    "arxiv_id": "2401.00582",
+    "titre": "An Analysis of Embedding Layers and Similarity Scores using Siamese Neural Networks"
+  },
+  {
+    "id": 28,
+    "question": "In the 370 M‑parameter pretraining experiment, how much does HelixLoop’s 36‑layer local variant reduce FLOPs, KV cache, and optimized decode latency compared to the 48‑layer ARLoop‑SW baseline while maintaining comparable validation loss?",
+    "arxiv_id": "2612.24497",
+    "titre": "HelixLoop: Scaling Looped Transformers with Loop Transition Blocks"
+  },
+  {
+    "id": 29,
+    "question": "What relative‑pitch score does Pitch‑RoPE achieve on Qwen2.5‑Omni‑7B after training on about 49k pitch items?",
+    "arxiv_id": "2612.25128",
+    "titre": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry"
+  },
+  {
+    "id": 30,
+    "question": "Which advanced technique was employed in the detailed analysis of the TuPy‑E corpus for hate speech detection?",
+    "arxiv_id": "2312.17704",
+    "titre": "TuPy-E: detecting hate speech in Brazilian Portuguese social media with a novel dataset and comprehensive analysis of models"
+  },
+  {
+    "id": 31,
+    "question": "Which four downstream tasks saw significant improvements as a result of the improved pre‑training described in the paper?",
+    "arxiv_id": "2601.00100",
+    "titre": "Learning Speech Representations with Variational Predictive Coding"
+  },
+  {
+    "id": 32,
+    "question": "What is the name of the method that learns to jointly augment multimodal data in feature space, as described in the summary?",
+    "arxiv_id": "2212.14453",
+    "titre": "Learning Multimodal Data Augmentation in Feature Space"
+  },
+  {
+    "id": 33,
+    "question": "What technique did the authors first apply to both explicit and implicit hate speech detection, and how did its effectiveness change when explicit entity triggers such as “rally” or “KKK” were present?",
+    "arxiv_id": "2212.14100",
+    "titre": "Leveraging World Knowledge in Implicit Hate Speech Detection"
+  },
+  {
+    "id": 34,
+    "question": "Which tasks are included in the Design Generation family of the Tangram‑DGU benchmark?",
+    "arxiv_id": "2612.24433",
+    "titre": "Tangram-DGU: Benchmarking Design Generation and Understanding in Multimodal Large Language Models"
+  },
+  {
+    "id": 35,
+    "question": "Which fragment of first‑order multiplicative linear logic (MLL1) did the authors identify as sufficient for many grammar representations, and what correspondence did they establish between this fragment and the extended tensor type calculus (ETTC)?",
+    "arxiv_id": "2112.15253",
+    "titre": "First order linear logic and tensor type calculus for categorial grammars"
+  },
+  {
+    "id": 36,
+    "question": "How are the referentially ambiguous questions in the AUB‑Wiki benchmark generated?",
+    "arxiv_id": "2612.24203",
+    "titre": "AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity"
+  },
+  {
+    "id": 37,
+    "question": "How many training steps does the proposed method use to obtain high‑quality text embeddings?",
+    "arxiv_id": "2401.00368",
+    "titre": "Improving Text Embeddings with Large Language Models"
+  },
+  {
+    "id": 38,
+    "question": "How does combining corpus‑specific tokenization with a specialized initialization and fine‑tuning strategy for vocabulary tokens affect the speed of transfer and the performance of fine‑tuned transformer models?",
+    "arxiv_id": "2112.14569",
+    "titre": "Fine-Tuning Transformers: Vocabulary Transfer"
+  },
+  {
+    "id": 39,
+    "question": "What additional level do the authors add to Marr's levels of analysis to create a common framework for machine cognition?",
+    "arxiv_id": "2612.25135",
+    "titre": "The Case for Machine Cognition"
+  },
+  {
+    "id": 40,
+    "question": "What method did the authors use to analyze how ChatGPT4 redacts perceived anomalous language in fragments of Joyce's *Ulysses*?",
+    "arxiv_id": "2401.00210",
+    "titre": "The Problem of Alignment"
+  },
+  {
+    "id": 41,
+    "question": "What is the size of the Leaner‑Pretrain dataset created by the pipeline that eliminates noise and minimizes vocabulary?",
+    "arxiv_id": "2501.00522",
+    "titre": "TinyHelen's First Curriculum: Training and Evaluating Tiny Language Models in a Simpler Language Environment"
+  },
+  {
+    "id": 42,
+    "question": "Which two key processes are highlighted for constructing Event Knowledge Graphs in the survey?",
+    "arxiv_id": "2112.15280",
+    "titre": "What is Event Knowledge Graph: A Survey"
+  },
+  {
+    "id": 43,
+    "question": "Which LLM was consistently best explained by a second‑order Theory‑of‑Mind‑like strategy according to Random Effects Bayesian Model Selection in the Colored Trails negotiation game?",
+    "arxiv_id": "2612.24649",
+    "titre": "When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators"
+  },
+  {
+    "id": 44,
+    "question": "Which inference framework is employed to replace the original variational objective function in the IBLMM, thereby avoiding intractable moment computation?",
+    "arxiv_id": "2112.14375",
+    "titre": "Variational Learning for the Inverted Beta-Liouville Mixture Model and Its Application to Text Categorization"
+  },
+  {
+    "id": 45,
+    "question": "Which two application scenarios of in‑context learning are highlighted in the survey?",
+    "arxiv_id": "2301.00234",
+    "titre": "A Survey on In-context Learning"
+  },
+  {
+    "id": 46,
+    "question": "What increase in held‑out accuracy was achieved by continuing RLVR training from Qwen3‑VL‑8B?",
+    "arxiv_id": "2612.24740",
+    "titre": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images"
+  },
+  {
+    "id": 47,
+    "question": "According to the study, how does the use of structured reasoning and worked‑out examples affect the deterioration of answer quality in GPT‑3.5‑turbo and GPT‑4 when they are red‑teamed on elementary calculation tasks?",
+    "arxiv_id": "2401.00290",
+    "titre": "Red Teaming for Large Language Models At Scale: Tackling Hallucinations on Mathematics Tasks"
+  },
+  {
+    "id": 48,
+    "question": "Which embedding model configurations reached human‑level agreement in the analysis of expressive piano performance characterizations?",
+    "arxiv_id": "2401.02979",
+    "titre": "Are we describing the same sound? An analysis of word embedding spaces of expressive piano performance"
+  },
+  {
+    "id": 49,
+    "question": "Which module in OpenQA selects the final answer with the highest probability?",
+    "arxiv_id": "2112.15356",
+    "titre": "OpenQA: Hybrid QA System Relying on Structured Knowledge Base as well as Non-structured Data"
+  },
+  {
+    "id": 50,
+    "question": "What is the name of the policy optimization algorithm introduced in the article that assigns credit over semantic interaction chunks rather than individual tokens?",
+    "arxiv_id": "2512.24873",
+    "titre": "Let It Flow: Agentic Crafting on Rock and Roll, Building the ROME Model within an Open Agentic Learning Ecosystem"
+  },
+  {
+    "id": 51,
+    "question": "What experimental result demonstrates that the Titans architecture can scale to context windows larger than 2 million tokens while achieving higher accuracy in needle‑in‑haystack tasks compared to baseline models?",
+    "arxiv_id": "2501.00663",
+    "titre": "Titans: Learning to Memorize at Test Time"
+  },
+  {
+    "id": 52,
+    "question": "Which language model, trained on German party manifestos, was used to identify the individual parties' contributions to the 2021 German coalition agreement?",
+    "arxiv_id": "2212.14648",
+    "titre": "Distant Reading of the German Coalition Deal: Recognizing Policy Positions with BERT-based Text Classification"
+  },
+  {
+    "id": 53,
+    "question": "Which clustering algorithms were employed to cluster the embeddings produced by PhoBERT_base in this study?",
+    "arxiv_id": "2112.15338",
+    "titre": "Clustering Vietnamese Conversations From Facebook Page To Build Training Dataset For Chatbot"
+  },
+  {
+    "id": 54,
+    "question": "What is the purpose of the axis attention mechanism introduced in KnowRA?",
+    "arxiv_id": "2501.00571",
+    "titre": "KnowRA: Knowledge Retrieval Augmented Method for Document-level Relation Extraction with Comprehensive Reasoning Abilities"
+  },
+  {
+    "id": 55,
+    "question": "Which multi‑modal entity alignment transformer approach dynamically predicts mutual correlation coefficients among modalities for fine‑grained entity‑level fusion and alignment?",
+    "arxiv_id": "2212.14454",
+    "titre": "MEAformer: Multi-modal Entity Alignment Transformer for Meta Modality Hybrid"
+  },
+  {
+    "id": 56,
+    "question": "What rank and Instance F1 score did the Hypers team achieve on the Bengali dataset in the ComMA@ICON shared task?",
+    "arxiv_id": "2112.15417",
+    "titre": "Hypers at ComMA@ICON: Modelling Aggressiveness, Gender Bias and Communal Bias Identification"
+  },
+  {
+    "id": 57,
+    "question": "What architectural modification does TextRGNN introduce to deepen the convolution network and mitigate over‑smoothing of node features?",
+    "arxiv_id": "2112.15060",
+    "titre": "TextRGNN: Residual Graph Neural Networks for Text Classification"
+  },
+  {
+    "id": 58,
+    "question": "What algorithmic framework does the article introduce to customize knowledge‑graph embeddings by adding custom nodes and links derived from manually vetted results, and what joint learning objective does it employ to preserve the original network structure while incorporating user custom annotations?",
+    "arxiv_id": "2212.14102",
+    "titre": "Customizing Knowledge Graph Embedding to Improve Clinical Study Recommendation"
+  },
+  {
+    "id": 59,
+    "question": "Do multi‑layer autoregressive Transformer language models need explicit positional encodings to distinguish between sequences with permuted tokens?",
+    "arxiv_id": "2501.00659",
+    "titre": "Why Are Positional Encodings Nonessential for Deep Autoregressive Transformers? Revisiting a Petroglyph"
+  },
+  {
+    "id": 60,
+    "question": "What RMS error does LLM‑Rubric achieve when predicting human judges’ assessment of overall user satisfaction on a 1–4 scale in the human‑AI information‑seeking task?",
+    "arxiv_id": "2501.00274",
+    "titre": "LLM-Rubric: A Multidimensional, Calibrated Approach to Automated Evaluation of Natural Language Texts"
+  }
+]
