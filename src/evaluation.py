@@ -93,6 +93,7 @@ def note_fidelite(resultat: dict) -> int | None:
         return None
     texte = rag._generer(PROMPT_FIDELITE.format(sources=rag.formater_sources(resultat["sources"]), reponse=resultat["reponse"]),
                          juge=True)
+    texte = re.sub(r"<think>.*?</think>", "", texte, flags=re.S)  # certains modèles (Qwen) écrivent leur réflexion
     chiffre = re.search(r"[1-5]", texte)
     return int(chiffre.group()) if chiffre else None
 

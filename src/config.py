@@ -32,4 +32,4 @@ CHEVAUCHEMENT = 100        # caractères partagés entre deux passages voisins
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 LLM_MODEL = os.getenv("LLM_MODEL", "openai/gpt-oss-20b")
 # Juge de l'évaluation : un AUTRE modèle (évite qu'un modèle se note lui-même) avec un quota Groq plus large
-JUGE_MODEL = os.getenv("JUGE_MODEL", "llama-3.1-8b-instant")
+JUGE_MODEL = os.getenv("JUGE_MODEL", "qwen/qwen3.8-27b")
