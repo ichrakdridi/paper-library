@@ -42,10 +42,11 @@ python -m pytest -q              # tests sans internet
 ## Utilisation, étape par étape
 
 ```bash
-# 1. Collecte : 240 articles arXiv (40 par année), sans doublons, avec leurs métadonnées
+# 1. Collecte : la collection utilisée (240 articles, 40 par année) est déjà fournie dans data/articles.json.
+#    À relancer seulement pour reconstruire une nouvelle collection (les questions d'évaluation seraient alors à refaire) :
 python -m src.collecte --categorie cs.CL --max 240 --annees 2021-2026
 
-# 2. Index : passages + vecteurs dans Qdrant (relancer après une collecte : seuls les nouveaux sont ajoutés)
+# 2. Index (obligatoire après un clone) : passages + vecteurs dans Qdrant (relancer après une collecte : seuls les nouveaux sont ajoutés)
 python -m src.index
 
 # 3. Serveur MCP : démonstration avec le client Python, ou avec l'inspecteur officiel
