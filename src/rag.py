@@ -44,10 +44,33 @@ def llm_juge():
     return _juge
 
 
+# Modèles de secours si le quota Groq est épuisé. L'évaluation le désactive : elle doit mesurer UN modèle précis.
+SECOURS = True
+
+
+def _quota_epuise(erreur: Exception) -> bool:
+    return "429" in str(erreur) or "rate_limit" in str(erreur)
+
+
 def _generer(prompt: str, juge: bool = False) -> str:
-    global _juge
+    global _juge, _llm
     if not juge:
-        return llm().invoke(prompt).content.strip()
+        try:
+            return llm().invoke(prompt).content.strip()
+        except Exception as erreur:
+            if not (SECOURS and _quota_epuise(erreur)):
+                raise
+            for modele in config.LLM_SECOURS:
+                if modele == config.LLM_MODEL:
+                    continue
+                print(f"[LLM] quota de {config.LLM_MODEL} épuisé -> {modele}")
+                config.LLM_MODEL, _llm = modele, None
+                try:
+                    return llm().invoke(prompt).content.strip()
+                except Exception as erreur_secours:
+                    if not _quota_epuise(erreur_secours):
+                        raise
+            raise
     try:
         return llm_juge().invoke(prompt).content.strip()
     except Exception as erreur:

@@ -35,5 +35,7 @@ CHEVAUCHEMENT = 100        # caractères partagés entre deux passages voisins
 # --- LLM (Groq, comme dans le cours)
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 LLM_MODEL = os.getenv("LLM_MODEL", "openai/gpt-oss-20b")
+# Si le quota journalier du modèle est épuisé (erreur 429), l'interface et le MCP passent au suivant
+LLM_SECOURS = ["openai/gpt-oss-120b", "qwen/qwen3.8-27b"]
 # Juge de l'évaluation : un AUTRE modèle (évite qu'un modèle se note lui-même) avec un quota Groq plus large
 JUGE_MODEL = os.getenv("JUGE_MODEL", "qwen/qwen3.8-27b")

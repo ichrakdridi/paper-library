@@ -34,6 +34,8 @@ from datetime import datetime
 from src import config, rag
 from src.collecte import charger_articles
 
+rag.SECOURS = False   # une évaluation mesure UN modèle : pas de bascule silencieuse vers un autre
+
 FICHIER_QUESTIONS = config.EVAL_DIR / "questions.json"
 # Questions « difficiles » : formulées sans le nom de la méthode, comme un vrai chercheur
 FICHIER_DIFFICILES = config.EVAL_DIR / "questions_difficiles.json"

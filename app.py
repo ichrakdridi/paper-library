@@ -8,7 +8,7 @@ Usage :
 import pandas as pd
 import streamlit as st
 
-from src import index, rag
+from src import config, index, rag
 from src.collecte import charger_articles
 
 
@@ -46,6 +46,7 @@ filtres = {"annee_min": annee_min, "annee_max": annee_max, "auteur": auteur}
 
 def afficher(resultat: dict) -> None:
     st.markdown(resultat["reponse"])
+    st.caption(f"Modèle : {config.LLM_MODEL}")
     if resultat["sources"]:
         with st.expander(f"Passages sources ({len(resultat['sources'])})"):
             for i, p in enumerate(resultat["sources"], 1):
