@@ -23,7 +23,11 @@ NB_ARTICLES_DEFAUT = 200
 # Sinon -> base Qdrant locale dans data/qdrant (aucun serveur à lancer, mais un seul programme à la fois).
 QDRANT_URL = os.getenv("QDRANT_URL")
 QDRANT_PATH = DATA_DIR / "qdrant"
-COLLECTION = "paper_library"
+# Expérience « texte complet » : TEXTE_COMPLET=1 -> on indexe le texte des PDF dans une AUTRE collection
+TEXTE_COMPLET = os.getenv("TEXTE_COMPLET", "0") == "1"
+COLLECTION = "paper_library_complet" if TEXTE_COMPLET else "paper_library"
+TEXTES_DIR = DATA_DIR / "textes"     # texte extrait des PDF (un .txt par article)
+PDF_DIR = DATA_DIR / "pdf"           # PDF temporaires (supprimés après extraction)
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 TAILLE_PASSAGE = 600       # caractères par passage
 CHEVAUCHEMENT = 100        # caractères partagés entre deux passages voisins

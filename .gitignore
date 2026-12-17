@@ -8,3 +8,4 @@ data/*
 !data/articles.json
 !data/eval/
 .pytest_cache/
+_to_delete/

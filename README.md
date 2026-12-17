@@ -3,7 +3,8 @@
 Assistant de recherche sur une bibliothèque de **240 articles arXiv** (NLP, catégorie `cs.CL`, 40 par année de 2021 à 2026) :
 **rechercher** des articles, les **résumer** et **comparer** leurs résultats, en **citant toujours les passages sources**.
 
-Projet du cours *AI Engineering* — sujet 4.
+Projet du cours *AI Engineering* (M. Nadjib Bendaoud) — sujet 4.
+Réalisé par **Ichrak Dridi** et **Nour Abouda**, Tek-Up 2026/2027.
 
 ## Architecture
 
@@ -63,6 +64,18 @@ python -m src.evaluation evaluer --generation 20
 
 # 6. (Optionnel, non réalisé) Fine-tuning : préparer les données, puis ouvrir le notebook dans Google Colab (GPU)
 python -m src.finetuning.preparer --n 200
+```
+
+```bash
+# 7. Benchmark « difficile » : questions sans le nom de la méthode (60 questions, génération évaluée sur toutes)
+python -m src.evaluation questions --difficile --n 60
+python -m src.evaluation evaluer --difficile --generation 60
+
+# 8. Expérience « texte complet » : indexer le texte des PDF (collection Qdrant séparée), puis comparer
+pip install pypdf
+python -m src.texte_complet                 # télécharge les PDF et extrait le texte (~20-30 min, reprise automatique)
+TEXTE_COMPLET=1 python -m src.index         # Windows : $env:TEXTE_COMPLET="1"; python -m src.index
+python -m src.evaluation comparer           # Recall / MRR : résumés vs texte complet, sans appel à Groq
 ```
 
 Par défaut, Qdrant est une base locale (`data/qdrant`) : un seul programme peut l'ouvrir à la fois.

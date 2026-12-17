@@ -1,6 +1,8 @@
 # Collecte
 arxiv
 python-dotenv
+# Texte complet des PDF (expérience)
+pypdf
 # RAG (comme dans le cours)
 langchain-core
 langchain-text-splitters

@@ -84,12 +84,23 @@ def id_passage(arxiv_id: str, numero: int) -> str:
     return str(uuid.uuid5(uuid.NAMESPACE_URL, f"arxiv:{arxiv_id}#{numero}"))
 
 
+def texte_a_indexer(article: dict) -> tuple[str, str]:
+    """Titre + résumé ; en mode TEXTE_COMPLET, on y ajoute le texte du PDF s'il a été extrait."""
+    texte = f"{article['titre']}\n\n{article['resume']}"
+    if config.TEXTE_COMPLET:
+        from src.texte_complet import texte_disponible
+        complet = texte_disponible(article)
+        if complet:
+            return f"{texte}\n\n{complet}", "texte complet"
+    return texte, "résumé"
+
+
 def decouper(articles: list[dict]) -> tuple[list[Document], list[str]]:
     """Articles -> passages LangChain (texte + métadonnées) et leurs identifiants."""
     decoupeur = RecursiveCharacterTextSplitter(chunk_size=config.TAILLE_PASSAGE, chunk_overlap=config.CHEVAUCHEMENT)
     documents, ids = [], []
     for article in articles:
-        texte = f"{article['titre']}\n\n{article['resume']}"
+        texte, source = texte_a_indexer(article)
         for numero, morceau in enumerate(decoupeur.split_text(texte)):
             documents.append(Document(page_content=morceau, metadata={
                 "arxiv_id": article["arxiv_id"],
@@ -99,6 +110,7 @@ def decouper(articles: list[dict]) -> tuple[list[Document], list[str]]:
                 "theme": article["theme"],
                 "url": article["url"],
                 "passage": numero,
+                "source": source,
             }))
             ids.append(id_passage(article["arxiv_id"], numero))
     return documents, ids
@@ -107,8 +119,11 @@ def decouper(articles: list[dict]) -> tuple[list[Document], list[str]]:
 def indexer(articles: list[dict]) -> int:
     """Ajoute (ou remplace) les passages des articles dans Qdrant. Renvoie le nombre de passages."""
     documents, ids = decouper(articles)
-    if documents:
-        magasin().add_documents(documents, ids=ids)
+    lot = 512                                  # par paquets : on voit la progression (texte complet = des milliers)
+    for debut in range(0, len(documents), lot):
+        magasin().add_documents(documents[debut:debut + lot], ids=ids[debut:debut + lot])
+        if len(documents) > lot:
+            print(f"  {min(debut + lot, len(documents))}/{len(documents)} passages indexés")
     return len(documents)
 
 
@@ -128,6 +143,7 @@ def main() -> None:
     articles = charger_articles()
     deja = articles_indexes()
     nouveaux = [a for a in articles if a["arxiv_id"] not in deja]
+    print(f"Collection Qdrant : {config.COLLECTION}")
     print(f"Articles dans la bibliothèque : {len(articles)}, déjà indexés : {len(deja)}, à indexer : {len(nouveaux)}")
     nb = indexer(nouveaux)
     print(f"Passages ajoutés à Qdrant : {nb}")

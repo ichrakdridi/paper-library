@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "question": "What kind of model is proposed to enable automated generation of implementations for problem‑solving activities that go beyond static domain knowledge and fixed algorithmic specifications?",
+    "arxiv_id": "2501.00562",
+    "titre": "An Overview and Discussion on Using Large Language Models for Implementation Generation of Solutions to Open-Ended Problems",
+    "fuite": false
+  },
+  {
+    "id": 2,
+    "question": "Which deep learning tasks were employed to enhance a chatbot's ability to interpret user input?",
+    "arxiv_id": "2201.02735",
+    "titre": "A Deep Learning Approach to Integrate Human-Level Understanding in a Chatbot",
+    "fuite": false
+  },
+  {
+    "id": 3,
+    "question": "What technique that uses the generation of similar cases within a multi‑agent framework has been shown to improve zero‑shot accuracy and F1‑score on medical question‑answering tasks?",
+    "arxiv_id": "2501.05464",
+    "titre": "LLM-MedQA: Enhancing Medical Question Answering through Case Studies in Large Language Models",
+    "fuite": false
+  },
+  {
+    "id": 4,
+    "question": "How can belief estimates be used as probabilistic constraints during dialogue generation to improve the success of strategic dialogue acts across adversarial, cooperative, and negotiation scenarios?",
+    "arxiv_id": "2512.24885",
+    "titre": "BEDA: Belief Estimation as Probabilistic Constraints for Performing Strategic Dialogue Acts",
+    "fuite": false
+  },
+  {
+    "id": 5,
+    "question": "Is fine‑tuning a relatively small language model on a specialized biomedical corpus able to achieve higher accuracy on specific information‑retrieval queries than much larger models?",
+    "arxiv_id": "2212.14206",
+    "titre": "Maximizing Use-Case Specificity through Precision Model Tuning",
+    "fuite": false
+  },
+  {
+    "id": 6,
+    "question": "What kind of linguistic resource that organizes words by meaning across languages was found useful for detecting related word pairs based on orthographic similarity?",
+    "arxiv_id": "2112.15124",
+    "titre": "Utilizing Wordnets for Cognate Detection among Indian Languages",
+    "fuite": false
+  },
+  {
+    "id": 7,
+    "question": "Can giving the model structured reasoning and worked‑out examples help mitigate its decline in answer quality on simple calculation and algebra problems?",
+    "arxiv_id": "2401.00290",
+    "titre": "Red Teaming for Large Language Models At Scale: Tackling Hallucinations on Mathematics Tasks",
+    "fuite": false
+  },
+  {
+    "id": 8,
+    "question": "What semi‑supervised technique that lets the training algorithm choose the most useful unlabeled sentences for labeling was employed to improve translation quality for a language with limited training data?",
+    "arxiv_id": "2301.00688",
+    "titre": "Active Learning for Neural Machine Translation",
+    "fuite": false
+  },
+  {
+    "id": 9,
+    "question": "What are the two novel pre‑training tasks proposed to improve alignment of visual moments with text and to capture time‑based relations in paired visual‑text data?",
+    "arxiv_id": "2212.14546",
+    "titre": "HiTeA: Hierarchical Temporal-Aware Video-Language Pre-training",
+    "fuite": false
+  },
+  {
+    "id": 10,
+    "question": "Can we improve automated assessment of natural language texts by prompting a large language model with multiple evaluation questions and then training a small feed‑forward network that includes both judge‑specific and shared parameters to predict each human judge’s scores?",
+    "arxiv_id": "2501.00274",
+    "titre": "LLM-Rubric: A Multidimensional, Calibrated Approach to Automated Evaluation of Natural Language Texts",
+    "fuite": false
+  },
+  {
+    "id": 11,
+    "question": "How many datasets have been created for recent research on incorporating individual traits into conversational agents?",
+    "arxiv_id": "2401.00609",
+    "titre": "A Survey of Personality, Persona, and Profile in Conversational Agents and Chatbots",
+    "fuite": false
+  },
+  {
+    "id": 12,
+    "question": "Can an AI language model be used to automatically correct grammatical and spelling mistakes, replace non‑standard medical terms with standard terminology, expand abbreviations, and reorganize clinical notes into canonical sections?",
+    "arxiv_id": "2501.00644",
+    "titre": "Efficient Standardization of Clinical Notes using Large Language Models",
+    "fuite": false
+  },
+  {
+    "id": 13,
+    "question": "What unsupervised data augmentation technique can generate contrasting dialogue examples that differ across several exchanges to improve reward models for evaluating extended conversations?",
+    "arxiv_id": "2512.24693",
+    "titre": "MUSIC: MUlti-Step Instruction Contrast for Multi-Turn Reward Models",
+    "fuite": false
+  },
+  {
+    "id": 14,
+    "question": "Is there a training‑free few‑shot method that leverages vision‑language models to generate multi‑angle textual descriptions of crop images, refines them iteratively with a large language model, and consequently boosts disease classification accuracy and question‑answering performance on a standard benchmark without any supervised fine‑tuning?",
+    "arxiv_id": "2512.24947",
+    "titre": "CPJ: Explainable Agricultural Pest Diagnosis via Caption-Prompt-Judge with LLM-Judged Refinement",
+    "fuite": false
+  },
+  {
+    "id": 15,
+    "question": "What overall correct‑answer percentage did the language model achieve on a full practice exam of the multiple‑choice portion of the law licensing test?",
+    "arxiv_id": "2212.14402",
+    "titre": "GPT Takes the Bar Exam",
+    "fuite": false
+  },
+  {
+    "id": 16,
+    "question": "In the context of improving multiple‑choice question answering, how does adding relevant factual knowledge compare to adding a knowledge graph in terms of its impact on performance?",
+    "arxiv_id": "2401.00388",
+    "titre": "FusionMind -- Improving question and answering with external context fusion",
+    "fuite": false
+  },
+  {
+    "id": 17,
+    "question": "What board game that combines asymmetric cooperation with natural language clues is being formulated as a Markov decision process for reinforcement learning experiments?",
+    "arxiv_id": "2212.14104",
+    "titre": "Towards automating Codenames spymasters with deep reinforcement learning",
+    "fuite": false
+  },
+  {
+    "id": 18,
+    "question": "Can having a model predict the feedback it would receive from an annotator improve its performance on question‑answering tasks compared to standard supervised fine‑tuning?",
+    "arxiv_id": "2401.00907",
+    "titre": "LaFFi: Leveraging Hybrid Natural Language Feedback for Fine-tuning Language Models",
+    "fuite": false
+  },
+  {
+    "id": 19,
+    "question": "Can a lightweight back‑channel that shares compact identifiers of each participant’s known facts and only transmits information missing to the receiver improve the accuracy of collective decisions?",
+    "arxiv_id": "2612.24280",
+    "titre": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "fuite": false
+  },
+  {
+    "id": 20,
+    "question": "Is there a method that keeps the per‑step memory usage constant while still allowing the model to retrieve information that has been overwritten, and does this approach maintain overall task performance?",
+    "arxiv_id": "2612.24831",
+    "titre": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
+    "fuite": false
+  },
+  {
+    "id": 21,
+    "question": "What architectural change involves adding a small update module at each loop exit and separating unshared prelude and coda layers around the standard attention core to keep each pass individually readable while improving performance?",
+    "arxiv_id": "2612.24497",
+    "titre": "HelixLoop: Scaling Looped Transformers with Loop Transition Blocks",
+    "fuite": false
+  },
+  {
+    "id": 22,
+    "question": "Is there a method that uses gradient‑based attribution on a small calibration dataset to selectively retain important singular components while replacing redundant layers with a minimal set of parameters for efficient large language model compression?",
+    "arxiv_id": "2501.00339",
+    "titre": "GRASP: Replace Redundant Layers with Adaptive Singular Parameters for Efficient Model Compression",
+    "fuite": false
+  },
+  {
+    "id": 23,
+    "question": "What approach builds evaluation questions by randomly assembling several independent knowledge statements taken from textbooks at test time, thus avoiding memorization, enabling multi‑knowledge assessment, and requiring only minimal, non‑expert annotation?",
+    "arxiv_id": "2512.24867",
+    "titre": "Encyclo-K: Evaluating LLMs with Dynamically Composed Knowledge Statements",
+    "fuite": false
+  },
+  {
+    "id": 24,
+    "question": "What are the primary shortcomings identified in existing studies on gender bias within natural language processing?",
+    "arxiv_id": "2112.14168",
+    "titre": "A Survey on Gender Bias in Natural Language Processing",
+    "fuite": false
+  },
+  {
+    "id": 25,
+    "question": "What simple finetuning approach that mixes source and target domain self‑supervision can stabilize training and prevent mode collapse when adapting large pretrained speech models with only a few hours of in‑domain audio?",
+    "arxiv_id": "2301.00304",
+    "titre": "Sample-Efficient Unsupervised Domain Adaptation of Speech Recognition Systems A case study for Modern Greek",
+    "fuite": false
+  },
+  {
+    "id": 26,
+    "question": "What type of deep learning model that processes text in both forward and backward directions and uses a weighting mechanism to focus on important words is employed to classify reviews as deceptive or truthful?",
+    "arxiv_id": "2112.14789",
+    "titre": "Attention-based Bidirectional LSTM for Deceptive Opinion Spam Classification",
+    "fuite": false
+  },
+  {
+    "id": 27,
+    "question": "What type of pretrained language model is employed to predict multi‑source epistemic stance at the clause level in political discourse?",
+    "arxiv_id": "2212.14486",
+    "titre": "Examining Political Rhetoric with Epistemic Stance Detection",
+    "fuite": false
+  },
+  {
+    "id": 28,
+    "question": "Can the newly released pre‑trained conversational AI model from late 2022 achieve state‑of‑the‑art performance on standard stance‑detection benchmarks while also providing explanations for its predictions?",
+    "arxiv_id": "2212.14548",
+    "titre": "How would Stance Detection Techniques Evolve after the Launch of ChatGPT?",
+    "fuite": false
+  },
+  {
+    "id": 29,
+    "question": "How can one systematically label the argumentative moves and distinguish theory‑oriented from evidence‑oriented statements in academic papers on international politics?",
+    "arxiv_id": "2401.00366",
+    "titre": "Argumentation in Waltz's \"Emerging Structure of International Politics''",
+    "fuite": false
+  },
+  {
+    "id": 30,
+    "question": "How many instruction‑tuning examples were used to fine‑tune the geoscience‑focused language model?",
+    "arxiv_id": "2401.00434",
+    "titre": "GeoGalactica: A Scientific Large Language Model in Geoscience",
+    "fuite": false
+  },
+  {
+    "id": 31,
+    "question": "What approach can automatically discover emerging research domains from citation and author‑movement patterns and maintain a living genealogy of surveys that preserves taxonomic continuity across updates?",
+    "arxiv_id": "2612.24627",
+    "titre": "SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies",
+    "fuite": false
+  },
+  {
+    "id": 32,
+    "question": "Can a speech model be trained by using a frozen large language model to create supervision from text transcriptions of speech, thereby avoiding the need for manually curated task‑specific question‑answer data and improving generalization to new tasks?",
+    "arxiv_id": "2601.06086",
+    "titre": "AzeroS: Extending LLM to Speech with Self-Generated Instruction-Free Tuning",
+    "fuite": false
+  },
+  {
+    "id": 33,
+    "question": "What components are included in the annotation scheme designed for the large‑scale Chinese learner corpus?",
+    "arxiv_id": "2112.15043",
+    "titre": "YACLC: A Chinese Learner Corpus with Multidimensional Annotation",
+    "fuite": false
+  },
+  {
+    "id": 34,
+    "question": "Is there a technique that automatically collects real conversational messages from a social networking platform, encodes them with a pre‑trained language model, groups them using unsupervised clustering methods, and determines the optimal clustering parameters by jointly considering multiple quality scores?",
+    "arxiv_id": "2112.15338",
+    "titre": "Clustering Vietnamese Conversations From Facebook Page To Build Training Dataset For Chatbot",
+    "fuite": false
+  },
+  {
+    "id": 35,
+    "question": "Can a neural network be trained to generate the compressed representation of another network's weight matrices, using a cosine‑based transform, for the task of predicting text one character at a time?",
+    "arxiv_id": "2112.15545",
+    "titre": "Training and Generating Neural Networks in Compressed Weight Space",
+    "fuite": false
+  },
+  {
+    "id": 36,
+    "question": "Is there a method that merges the hidden representations of an original language model and its fine‑tuned version within a shared parameter space, using adaptive reconstruction of hidden states, to preserve the original capabilities while adding compact, domain‑specific expertise?",
+    "arxiv_id": "2501.00530",
+    "titre": "Superposition in Transformers: A Novel Way of Building Mixture of Experts",
+    "fuite": false
+  },
+  {
+    "id": 37,
+    "question": "What two kinds of errors does the proposed statistical summary aim to capture when comparing generated data distributions to the target distribution in generative modeling?",
+    "arxiv_id": "2212.14578",
+    "titre": "MAUVE Scores for Generative Models: Theory and Practice",
+    "fuite": false
+  },
+  {
+    "id": 38,
+    "question": "What political orientation was found to be significantly over‑represented in the English‑language version of the knowledge source?",
+    "arxiv_id": "2301.00671",
+    "titre": "Political representation bias in DBpedia and Wikidata as a challenge for downstream processing",
+    "fuite": false
+  },
+  {
+    "id": 39,
+    "question": "Can the roles or positions of tokens be used to predict the amplitude and phase of a task‑relevant component of the attention scores?",
+    "arxiv_id": "2612.24689",
+    "titre": "Transformers Are Wave Transformers: A Hypothesis and Experimental Evidence",
+    "fuite": false
+  },
+  {
+    "id": 40,
+    "question": "What type of artificial intelligence models were investigated for generating deceptive email messages?",
+    "arxiv_id": "2301.00665",
+    "titre": "Targeted Phishing Campaigns using Large Scale Language Models",
+    "fuite": false
+  },
+  {
+    "id": 41,
+    "question": "Can a gating mechanism based on a self‑supervised reconstruction loss, calibrated on unlabeled data and updated with an exponential moving average, be used to selectively trigger additional model updates during inference without training any auxiliary classifier?",
+    "arxiv_id": "2601.00894",
+    "titre": "When to Ponder: Adaptive Compute Allocation for Code Generation via Test-Time Training",
+    "fuite": false
+  },
+  {
+    "id": 42,
+    "question": "What type of training objective combines a supervised classification loss, a loss that aligns the distributions of feature weights for sentiment categories, and a loss that enforces domain‑invariant representations to improve cross‑domain sentiment classification?",
+    "arxiv_id": "2112.15290",
+    "titre": "Domain Adaptation with Category Attention Network for Deep Sentiment Analysis",
+    "fuite": false
+  },
+  {
+    "id": 43,
+    "question": "Which theoretical framework is employed to model the stochastic distribution of mobile terminals and to derive closed‑form expressions for secrecy outage probability and ergodic secrecy capacity in the downlink communication scenario?",
+    "arxiv_id": "2112.14192",
+    "titre": "Robust Security Analysis Based on Random Geometry Theory for Satellite-Terrestrial-Vehicle Network",
+    "fuite": false
+  },
+  {
+    "id": 44,
+    "question": "What proportion of papers that mention the term in their title or abstract use the longer spelling, the shorter spelling, or both?",
+    "arxiv_id": "2501.00598",
+    "titre": "\"Dialogue\" vs \"Dialog\" in NLP and AI research: Statistics from a Confused Discourse",
+    "fuite": false
+  },
+  {
+    "id": 45,
+    "question": "What method enables the classification of very long legal documents by processing only a collection of randomly selected short excerpts instead of the entire text?",
+    "arxiv_id": "2512.24997",
+    "titre": "Classifying long legal documents using short random chunks",
+    "fuite": false
+  },
+  {
+    "id": 46,
+    "question": "What new research paradigm is proposed to replace binary detection of hallucinations with a more detailed analysis that includes error localization, causal explanation, and content correction?",
+    "arxiv_id": "2601.09734",
+    "titre": "From Detection to Diagnosis: Advancing Hallucination Analysis with Automated Data Synthesis",
+    "fuite": false
+  },
+  {
+    "id": 47,
+    "question": "What training approach involves introducing a specialized data mixture during the annealing phase of pretraining to improve downstream task performance?",
+    "arxiv_id": "2501.00656",
+    "titre": "2 OLMo 2 Furious",
+    "fuite": false
+  },
+  {
+    "id": 48,
+    "question": "What approach can be used to trace and edit the parts of a language model that handle relationship information, in order to achieve a better trade‑off between specificity and generalization?",
+    "arxiv_id": "2401.02976",
+    "titre": "Trace and Edit Relation Associations in GPT",
+    "fuite": false
+  },
+  {
+    "id": 49,
+    "question": "What method did the researchers use to analyze the interview transcripts, combining a manual coding technique with an automated text‑analysis approach?",
+    "arxiv_id": "2401.02975",
+    "titre": "Uncovering Regulatory Affairs Complexity in Medical Products: A Qualitative Assessment Utilizing Open Coding and Natural Language Processing (NLP)",
+    "fuite": false
+  },
+  {
+    "id": 50,
+    "question": "Can we automatically learn joint augmentations for multimodal data in feature space that work across any combination of modalities and improve performance?",
+    "arxiv_id": "2212.14453",
+    "titre": "Learning Multimodal Data Augmentation in Feature Space",
+    "fuite": false
+  },
+  {
+    "id": 51,
+    "question": "What transformer-based approach dynamically predicts mutual correlation coefficients among modalities to achieve fine‑grained, entity‑level modality fusion for multi‑modal entity alignment?",
+    "arxiv_id": "2212.14454",
+    "titre": "MEAformer: Multi-modal Entity Alignment Transformer for Meta Modality Hybrid",
+    "fuite": false
+  },
+  {
+    "id": 52,
+    "question": "What approach can be used to create intervention scenarios that quantify the contribution of different parts of a large language model to its causal reasoning, particularly for pairwise causal discovery that leverages both contextual knowledge and limited numerical calculations?",
+    "arxiv_id": "2401.00139",
+    "titre": "Enhancing Causal Reasoning in Large Language Models: A Causal Attribution Model for Precision Fine-Tuning",
+    "fuite": false
+  },
+  {
+    "id": 53,
+    "question": "What underlying principle does the paper identify as the basis for the best‑known objective for learning speech representations?",
+    "arxiv_id": "2601.00100",
+    "titre": "Learning Speech Representations with Variational Predictive Coding",
+    "fuite": false
+  },
+  {
+    "id": 54,
+    "question": "Can a state‑space based sequence model be enhanced with a specially designed layer that improves its ability to recall earlier tokens and compare tokens across the sequence, and can such a model—especially when combined with a small number of attention layers—achieve lower perplexity and faster generation than standard attention‑only models on large text corpora?",
+    "arxiv_id": "2212.14052",
+    "titre": "Hungry Hungry Hippos: Towards Language Modeling with State Space Models",
+    "fuite": false
+  },
+  {
+    "id": 55,
+    "question": "What pipeline can be used to reduce noise and vocabulary size in text data while preserving genre‑specific patterns, thereby creating smaller pre‑training and instruction‑following datasets that retain essential language distribution characteristics for training compact language models?",
+    "arxiv_id": "2501.00522",
+    "titre": "TinyHelen's First Curriculum: Training and Evaluating Tiny Language Models in a Simpler Language Environment",
+    "fuite": false
+  },
+  {
+    "id": 56,
+    "question": "What technique can improve the accuracy of large language model scientific reasoning by having a pair of agents—one that generates an initial response and another that reviews and refines it—run across several independent reasoning attempts and then combine the results, without requiring additional training?",
+    "arxiv_id": "2501.00430",
+    "titre": "Enhancing LLM Reasoning with Multi-Path Collaborative Reactive and Reflection agents",
+    "fuite": false
+  },
+  {
+    "id": 57,
+    "question": "Under what conditions does providing more detailed, step‑by‑step credit assignment in reinforcement learning degrade performance compared to using only outcome‑level feedback?",
+    "arxiv_id": "2612.24328",
+    "titre": "The Fidelity-Resolution Principle: When Fine-Grained Credit Helps or Hurts Reinforcement Learning",
+    "fuite": false
+  },
+  {
+    "id": 58,
+    "question": "How can we selectively fuse local visual patches with language representations of salient visual concepts to reduce the mismatch between generated pictures and their descriptions when training with artificially created picture‑description pairs?",
+    "arxiv_id": "2501.00437",
+    "titre": "Unleashing Text-to-Image Diffusion Prior for Zero-Shot Image Captioning",
+    "fuite": false
+  },
+  {
+    "id": 59,
+    "question": "Is there a benchmark that uses multi‑turn conversations containing hidden personal information to evaluate how well conversational AI agents preserve user secrets?",
+    "arxiv_id": "2512.24848",
+    "titre": "PrivacyBench: A Conversational Benchmark for Evaluating Privacy in Personalized AI",
+    "fuite": false
+  },
+  {
+    "id": 60,
+    "question": "Which recently developed information criterion, extending the usual criterion for singular models, was evaluated in the study?",
+    "arxiv_id": "2212.14074",
+    "titre": "Choosing the Number of Topics in LDA Models -- A Monte Carlo Comparison of Selection Criteria",
+    "fuite": false
+  }
+]

@@ -1,5 +1,5 @@
 """
-Étape 5 — Interface web (Streamlit).
+Étape 3 (suite) — Interface web (Streamlit) au-dessus du RAG.
 
 Usage :
     streamlit run app.py
